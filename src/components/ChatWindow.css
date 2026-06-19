@@ -1,0 +1,146 @@
+/* .chat-window {
+  flex: 1;
+  height: 100vh;
+  background: #000;
+  display: flex;
+  flex-direction: column;
+}
+
+.messages {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+  
+}
+
+.messages::-webkit-scrollbar {
+  width: 6px;
+}
+
+.messages::-webkit-scrollbar-thumb {
+  background: #333;
+  border-radius: 10px;
+}
+
+.message {
+  max-width: 350px;
+  padding: 12px 18px;
+  border-radius: 20px;
+  margin-bottom: 15px;
+  font-size: 15px;
+  height: 50px;
+}
+
+.message.user {
+  background: #1c1c1c;
+  color: white;
+  margin-left: auto;
+}
+
+.message.yooo {
+  background: #1c1c1c;
+  color: white;
+  border: 1px solid #333;
+}
+
+.button-input {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px;
+  background: rgba(0, 0, 0, 0.8);
+}
+
+.input-wrapper {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  background: rgba(25, 25, 25, 0.95);
+  border: 1px solid #2a2a2a;
+  border-radius: 35px;
+  padding: 0 15px;
+}
+
+.input-wrapper input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: white;
+  padding: 15px 10px;
+  font-size: 15px;
+}
+
+.input-wrapper input::placeholder {
+  color: #888;
+}
+
+.icon {
+  width: 40px;
+  height: 30px;
+  color: #aaa;
+  cursor: pointer;
+  margin-left: 12px;
+  transition: 0.3s;
+}
+
+.icon:hover {
+  color: white;
+}
+
+.button-input button {
+  width: 60px;
+  height: 50px;
+  border: none;
+  border-radius: 50%;
+  background: #1f1f1f;
+  color: white;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.button-input button:hover {
+  background: #333;
+} */
+
+.chat-window {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background-color: #343541;
+}
+
+/* message area */
+.messages {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+/* input at bottom */
+.button-input {
+  display: flex;
+  padding: 15px;
+  background-color: #40414f;
+}
+
+.button-input input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  font-size: 14px;
+}
+
+.button-input button {
+  margin-left: 10px;
+  padding: 12px 18px;
+  border-radius: 8px;
+  border: none;
+  background-color: #19c37d;
+  cursor: pointer;
+}
